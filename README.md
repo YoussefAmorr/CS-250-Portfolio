@@ -21,3 +21,8 @@ I approach development by clarifying requirements, breaking work into manageable
 ## What does it mean to be a good team member in software development?
 
 Being a good team member means communicating clearly, following through on commitments, and helping the team achieve a shared goal. It also means asking specific questions early, listening to different perspectives, and making blockers or scope changes visible before they create unnecessary rework. My simulated developer and tester communications emphasized confirming priorities, acceptance criteria, and expected results with the appropriate people. In a real team, I would document those decisions beside the related backlog items, share useful feedback respectfully, and take responsibility for the quality of our work. A strong teammate remains open to change and helps turn feedback into practical improvements.
+
+
+# CS 230 | Operating Platforms
+
+[Draw It or Lose It — software design document and reflection](./CS%20230/)
